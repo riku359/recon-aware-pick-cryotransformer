@@ -12,3 +12,8 @@
 **/pretrained_model/**
 **/test_data/**
 **/train_val_test_data/**
+
+# --- recon-aware-pick local additions ---
+__pycache__/
+*.pyc
+/pretrained_model
